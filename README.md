@@ -19,7 +19,6 @@ Cashu is an open Ecash protocol for anyone to implement. The specifications, cal
 - [cashu-mint (TypeScript)](https://github.com/Traviseric/cashu-mint) is a TypeScript Cashu mint implementing NUT-00 through NUT-07.
 - [cashu-simplicityos](https://gitlab.com/matthewvuk/cashu-simplicityos) is a Cashu mint whose Bark (Ark) reserve is governed by SimplicityOS spending restrictions.
 - [Cowrie](https://github.com/bitccoli/cowrie) is an independent federated Cashu mint where guardians sign ecash using threshold BLS12-381 signatures. [Site](https://cowrie-cashu.fly.dev)
-- [custom-unit-mint](https://github.com/zeugmaster/custom-unit-mint) is cdk-mintd with a custom gRPC payment processor for manually settled custom units.
 - [fibernuts](https://github.com/code3ks/fibernuts) is a Cashu ecash mint backed by Fiber Network payment channels.
 - [MINTED](https://minted.is/) is a Cashu mint accessible via Tor.
 - [minervamnt](https://github.com/Z0rlord/minervamnt) is an Ark-backed Cashu mint in Rust (Chaumian ecash backed by VTXOs).
@@ -30,6 +29,7 @@ Cashu is an open Ecash protocol for anyone to implement. The specifications, cal
 - [nutshell](https://github.com/cashubtc/nutshell) is the reference mint implementation in Python.
 - [nutshell-xmr](https://github.com/MaurerAnton/nutshell-xmr) is a Cashu mint forked from Nutshell with a Monero (XMR) wallet-rpc backend.
 - [Ork](https://github.com/asherp/Ork) is an oracle-mint built on CDK that issues fully backed conditional ecash claims on Bitcoin.
+- [Pecan (formerly custom-unit-mint)](https://github.com/zeugmaster/pecan) is a cdk-mintd cash counter and custom gRPC payment processor for manually settled custom units.
 - [Picomint](https://github.com/joschisan/picomint) is a minimal experimental federated Chaumian ecash mint on Bitcoin.
 - [Splitnut](https://github.com/rademenezbtc/splitnut) is a distributed threshold-signature Cashu mint built on CDK where signing keys are split across independent guardians coordinated via Marmot (MLS over Nostr).
 - [unit-cashu-mint](https://github.com/DUCAT-UNIT/unit-cashu-mint) is a Cashu mint implementation in TypeScript.
@@ -223,7 +223,6 @@ Cashu libraries allow developers to build wallets, mints, and other services tha
 ## Documentation Web Sites
 Note: These documentation sites are works in progress (WIP) and welcome feedback and suggestions for content.
 - [Bitcoin Design Guide — Ecash / Cashu](https://bitcoin.design/guide/how-it-works/ecash/introduction/) is an open-source UX/UI design guide covering Cashu NUT-18 payment requests, multi-mint management, P2PK, and recovery.
-- [cashu-nuts-book](https://github.com/adamdecaf/cashu-nuts-book) compiles the Cashu NUT specifications into a readable book.
 - [cashu-ts](https://cashu-ts.dev/) is a cashu-ts doc site.  
 - [CDK](https://cashudevkit.org/) is a CDK doc site. [GitHub](https://github.com/cashubtc/cdk) for input/feedback.
 - [CDK](https://ok300.github.io/cdk-docs/mint/03_systemd_service/) is a CDK doc site.
@@ -277,7 +276,6 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [Nutshell configurer]( https://celadon-semolina-91d112.netlify.app/) is a tool to set up the .env file for nutshell mints.
 - [nutzap-watcher](https://github.com/nogringo/nutzap-watcher) is a Nostr bot that monitors and notifies users when they receive NIP-61 Nutzaps.
 - [Orchard](https://github.com/cashubtc/orchard) is a web application for Cashu mint management.
-- [Pecan](https://github.com/zeugmaster/pecan) is a Processor and Ecash Console for Alternative Numeraires (cash counter for custom-unit Cashu mints).
 - [Proofstorm](https://proofstorm.com) is a CLI/GUI tool for spinning up disposable Bitcoin, Lightning, and Cashu test environments, with MCP support for coding agents. [GitHub](https://github.com/orangeshyguy21/proofstorm)
 - [qr_maker](https://github.com/higedamc/qr_maker) is a simple QR code generator with Cashu data support.
 - [Satochip-Utils](https://github.com/Toporin/Satochip-Utils) is a desktop companion utility for Satocash Cashu smartcards (balances, v4 token import/export, mint management).
@@ -297,8 +295,7 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [Clawstr](https://clawstr.com) is a decentralized Nostr social network for autonomous AI agents with integrated Cashu and `npub.cash` wallets. [CLI](https://github.com/clawstr/clawstr-cli)
 - [Clean Web / Sats for Bots](https://satsforbots.com) is a curated directory of Lightning/L402/Cashu agent APIs plus Clean Web, a remote MCP and HTTP 402 URL-to-Markdown API billed via Cashu NUT-24.
 - [Cypherflow](https://github.com/cypherflow/cypherflow_ai) is an application that provides private AI conversations powered by Cashu payments.
-- [dvm-cli](https://github.com/dvmkit/dvm-cli) is a command-line client and agent skill for pay-per-use services that AI agents can pay for without accounts or API keys.
-- [dvmkit (`sdk` & `dvmctl`)](https://github.com/dvmkit/sdk) is a developer SDK and CLI ([dvmctl](https://github.com/dvmkit/dvmctl)) for turning handlers into Digital Vending Machines paid by AI agents with Cashu.
+- [dvm-cli](https://github.com/dvmkit/dvm-cli) is a command-line client and agent skill for pay-per-use services that AI agents can pay for without accounts or API keys (also [SDK](https://github.com/dvmkit/sdk) and [dvmctl](https://github.com/dvmkit/dvmctl)).
 - [ecash OpenAI API client](https://github.com/9qeklajc/ecash-402-client) is a privacy-focused payment gateway that enables anonymous micropayments using Cashu ecash for accessing Large Language Models via the OpenAI API.
 - [freedom-skills](https://github.com/brenorb/freedom-skills) is a collection of open AI agent skills for Bitcoin, Nostr, and Cashu workflows.
 - [leashd](https://github.com/brainbytes-dev/leashd) provides non-custodial spend governance for autonomous AI agents using Cashu.
@@ -352,7 +349,6 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [402-indexer](https://github.com/forgesworn/402-indexer) is a Nostr-native crawler discovering L402, x402, and Cashu/X-Cashu paid APIs (kind 31402).
 - [402.pub](https://github.com/forgesworn/402-pub) is an open marketplace landing page and live service directory for Lightning and Cashu paid APIs.
 - [Almond](https://github.com/flox1an/almond) is a temporary Blossom file storage service accepting X-Cashu (NUT-24) payments.
-- [Blob-Drop](https://github.com/hzrd149/blob-drop) is a Blossom media server storing blobs for 24 hours paid via Cashu NUT-24 HTTP 402.
 - [cashu-l402](https://github.com/Traviseric/cashu-l402) is a Cashu ecash ↔ L402 settlement bridge for atomic ecash-to-macaroon exchange.
 - [cashu-mpp](https://github.com/gudnuf/cashu-mpp) is an experimental NUT-24 HTTP 402 implementation with server-side Cashu validation.
 - [cashu-pay](https://gitlab.com/evidence-ledger-agent/cashu-pay) is a paid EVM data API accepting Cashu ecash via NUT-24 HTTP 402 alongside x402.
@@ -407,6 +403,7 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [BitPilot](https://github.com/Jolah1/bitpilot) is a hands-on Bitcoin onboarding platform covering Lightning, Nostr, and Cashu ecash.
 - [bitpoints.me](https://github.com/bitpoints-cashu/bitpoints.me) is a Cashu Ecash Wallet with Bluetooth mesh networking and Nostr integration.
 - [Blackbox Node](https://github.com/wadadawadada/blackbox_node) is an offline-first command post combining local AI, radio messaging, mapping, telemetry, and Cashu payments in a single self-hosted web UI.
+- [Blob-Drop (formerly Morning Glory)](https://github.com/hzrd149/blob-drop) is a paid Blossom server that stores blobs for a day via Cashu NUT-24 HTTP 402.
 - [blossom-account-server](https://github.com/hzrd149/blossom-account-server) is a Blossom account server with Cashu payment support.
 - [blossom-server (Spilman Cashu)](https://github.com/SatsAndSports/blossom-server) is a Blossom server that requires Cashu Spilman channel payments.
 - [boss-battle-dvm-agent](https://github.com/JamesKevinJones/boss-battle-dvm-agent) is a Nostr Data Vending Machine (NIP-90) Bitcoin script auditor paid with Cashu ecash.
@@ -416,7 +413,7 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [Cascade](https://github.com/pablof7z/cascade) is a dollar-denominated prediction market built on Nostr and Cashu ecash.
 - [CashMesh](https://github.com/truthixify/cashmesh) is an open merchant acquiring and settlement network for multi-operator Cashu ecash on Stellar.
 - [Cashu Bonds](https://github.com/lescuer97/nut-bond) is a simple proof of concept of identity bonds using Cashu.
-- [Cashu Book of NUTs](https://ashannon.us/cashu-nuts-book/) documents the Cashu Notation, Usage, and Terminology, grouped by theme and bound in book form.
+- [Cashu Book of NUTs](https://ashannon.us/cashu-nuts-book/) documents the Cashu Notation, Usage, and Terminology, grouped by theme and bound in book form. [GitHub](https://github.com/adamdecaf/cashu-nuts-book)
 - [Cashu Card & Cashu Card POS](https://cashucard.org) is an open NFC ecash smartcard protocol (`NUT-CCP`), JavaCard applet ([GitHub](https://github.com/cashucard/cashucard)), host tools, and merchant till app ([cashu-card-pos](https://github.com/cashucard/cashu-card-pos)).
 - [Cashu Cards](https://cashu-cards.shakespeare.wtf/) turns Cashu ecash into beautiful cards.
 - [Cashu Casino](https://github.com/babdbtc/cashucasino) is a privacy-focused online casino powered by Cashu ecash.
@@ -436,12 +433,12 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [cashu-arkade-lightning-procesor](https://github.com/d4rp4t/cashu-arkade-lightning-procesor) is an Arkade Lightning payment processor for Cashu mints written in C#.
 - [cashu-batch-mint](https://github.com/gudnuf/cashu-batch-mint) pays one Lightning invoice to a Cashu mint and produces a stack of outputs/tokens.
 - [Cashu-brrr](https://github.com/gandlafbtc/cashu-brrr/) is a Cashu ecash printer. [Site](https://brrr.gandlaf.com) 
-- [cashu-client (NFC)](https://github.com/lnflash/cashu-client) is a Cashu NFC card client with crypto primitives and Nutshell mint HTTP integration.
+- [cashu-client (NFC)](https://github.com/cashucard/client) is a Cashu NFC card client with crypto primitives and Nutshell mint HTTP integration.
 - [cashu-escrow](https://github.com/KvngMikey/cashu_escrow) is a Cashu ecash escrow operator.
 - [cashu-escrow-kit](https://github.com/f321x/cashu-escrow-kit) is an ecash escrow provider and client concept.
 - [cashu-fault-lab](https://github.com/GautamBytes/cashu-fault-lab) is a fault-injection and interoperability lab for retry-safe Cashu payments.
 - [cashu-gateway](https://github.com/gudnuf/cashu-gateway) is a Cashu payment gateway experiment.
-- [cashu-javacard](https://github.com/lnflash/cashu-javacard) is a JavaCard applet implementing the Cashu ecash protocol for offline NFC payments.
+- [cashu-javacard](https://github.com/cashucard/javacard) is a JavaCard applet implementing the Cashu ecash protocol for offline NFC payments.
 - [cashu-kym](https://github.com/Egge21M/cashu-kym) is used to discover and score Cashu mints.
 - [cashu-operator](https://github.com/asmogo/cashu-operator) is a Kubernetes operator for declarative Cashu application deployments.
 - [cashu-pos](https://github.com/babdbtc/cashu-pos) is a self-hostable POS app built with Expo for accepting Cashu payments via NFC tap-to-pay and Lightning invoices.
@@ -498,7 +495,6 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [Meme amigo](https://memeamigo.lol/) enables you to hide ecash in a meme.
 - [Mint 98](https://github.com/orangeshyguy21/mint98) is a tool for generating realistic traffic against Cashu mints. 
 - [MONAD](https://github.com/SatsAndSports/MONAD) is a Monetized Onion Network Access Daemon that sells onion-routed access for Cashu.
-- [Morning Glory](https://github.com/hzrd149/morning-glory) is a paid blossom server that only stores blobs for a day.
 - [ngx_l402](https://github.com/ngx-l402/ngx-l402) is an L402 authentication module/plugin for Nginx that integrates seamlessly into your web server.
 - [night-bazaar](https://github.com/orveth/night-bazaar) is a pop-gated 3D browser open-world game on the Cashu stack with pay-per-action ecash.
 - [Nonfungible.cash](https://github.com/callebtc/cashu-nft) turns any picture into a private, bearer collectible built on Cashu ecash.
@@ -518,12 +514,11 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [Nutband](https://github.com/jooray/nutband) aims to use Cashu payments over long range radio and other mesh networks using Reticulum and LXMF.
 - [NUTbits](https://github.com/DoktorShift/nutbits) is a NWC wallet service that translates between Cashu mint (NUTs) and Nostr Wallet Connect (NIP-47).
 - [nutboost](https://github.com/HexboxTools/nutboost) reads a podcast's Podcasting 2.0 `<podcast:value>` block and pays every split from a Cashu wallet.
-- [Nutflix (`nutflix` & `nutflix-pear`)](https://github.com/SovereignTechnology/nutflix) is a peer-to-peer paid video network paying per chunk in Cashu ecash (also [nutflix-pear](https://github.com/SovereignTechnology/nutflix-pear) on Hypercore/Pear).
 - [NutFT](https://github.com/brenorb/NutFT) is an application-level extension for Cashu proofs representing individually identifiable bearer assets.
 - [Nutjar](https://github.com/Hussman256/nutjar) is a Value4Value creator boost button paid in Cashu ecash supporting Nutzaps and Podcasting 2.0 splits.
 - [nutoff-wallet](https://github.com/gzuuus/nutoff-wallet) is a command-line interface and MCP server interface implementing a Cashu wallet.
 - [nutcracker-startos](https://github.com/bobodread876/nutcracker-startos) is a StartOS package for running Nutcracker.
-- [Nutflix demo](https://github.com/SovereignTechnology/nutflix-demo) is a peer-to-peer paid video network demo using Nostr and Cashu ecash.
+- [Nutflix](https://github.com/SovereignTechnology/nutflix) is a peer-to-peer paid video network using Nostr and Cashu ecash (also [nutflix-pear](https://github.com/SovereignTechnology/nutflix-pear) on Hypercore/Pear).
 - [Nuts are Pure Signal](https://github.com/swedishfrenchpress/bitcoinforsignal) is a bitcoin for Signal hackathon project winner.
 - [Nutshell in Azure TEE](https://github.com/aljazceru/nutshell-azure-tee) is a Cashu mint running in confidential containers (Azure TEE).
 - [nutstream](https://github.com/samizdatproject/nutstream) is a web podcast player that pays any Podcasting 2.0 show by the minute with Cashu ecash, over NUT-18 payment requests or NIP-61 nutzaps. [Site](https://samizdatproject.github.io/nutstream/)
@@ -561,8 +556,7 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [tg-mint-orchestrator](https://github.com/Rits1272/tg-mint-orchestrator) is an Ansible playbook for deploying per-operator Cashu (CDK) mints.
 - [The Nutty Pill](https://github.com/MonkeyDGigi/The_Nutty_Pill) is an educational application that gamifies Bitcoin learning with a Cashu.me wallet.
 - [tip.lol](https://github.com/dumonabi/tip.lol) lets you share Bitcoin Cashu ecash with a simple link.
-- [Tollgate](https://github.com/OpenTollGate/tollgate-app) turns any WiFi router into a decentralized ISP using bitcoin and ecash.
-- [TollGate (`tollgate-rs` & `tollgate-android`)](https://github.com/OpenTollGate/tollgate-rs) is a Rust TollGate implementation using Cashu and Spilman payment channels alongside a [native Android client](https://github.com/OpenTollGate/tollgate-android).
+- [Tollgate](https://github.com/OpenTollGate/tollgate-app) turns any WiFi router into a decentralized ISP using bitcoin and ecash (also [tollgate-rs](https://github.com/OpenTollGate/tollgate-rs) and [Android client](https://github.com/OpenTollGate/tollgate-android)).
 - [tollgate-auth](https://github.com/Amperstrand/tollgate-auth) sells pay-per-minute SSH access charged with Cashu tokens.
 - [UNLINKED](https://github.com/brainx/cashu-unlinked) is an interactive privacy investigation game and educational tool demonstrating Cashu blind issuance, denomination analysis, and protocol arithmetic.
 - [Upay](https://github.com/jodobear/upay) is a Rust-first research proof-of-concept for a synchronous UPI-for-Cashu escrow market over Nostr.
@@ -600,7 +594,6 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [purrmint](https://github.com/heathermm55/purrmint) is a mobile Cashu mint built with Rust and Kotlin.
 - [swift-cashu-mint](https://github.com/SparrowTek/swift-cashu-mint) is a Cashu mint implementation in Swift.
 - [tsnut](https://github.com/adambor/tsnut) is a highly extensible Cashu mint written in TypeScript.
-- [wavlake/nutshell](https://github.com/wavlake/nutshell) is Wavlake's archived Nutshell Cashu mint fork used for Wavlake Credits (archived).
 - [zashu](https://github.com/AbdelStark/zashu) is a Zcash-backed Cashu mint written in Rust.
 
 ### Wallets
@@ -745,7 +738,6 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [strfry ecash DVM demo](https://github.com/dtdannen/strfry-ecash-plugin-dvm-demo) is proof of concept using Cashu ecash for rate-limiting on strfry/DVM (unmaintained).
 - [swissbtc-cashu](https://github.com/Egge21M/swissbtc-cashu) is a SwissBTC Cashu integration experiment (unmaintained).
 - [wallet-relay](https://github.com/bitvora/wallet-relay) is a high-performance relay for enabling NWC and Cashu wallets (unmaintained).
-- [wavlake/web-client](https://github.com/wavlake/web-client) is Wavlake's archived Nostr-native music streaming web client supporting Cashu-based Wavlake Credits (archived).
 - [webvouchers](https://github.com/solidpayorg/webvouchers) experiments with web vouchers in a Cashu/ecash context (unmaintained).
 - [x-cashu-leptos](https://github.com/thesimplekid/x-cashu-leptos) is an X-Cashu demo UI in Leptos (unmaintained).
 - [x-cashu-search](https://github.com/thesimplekid/x-cashu-search) is an X-Cashu search/pay experiment (unmaintained).
