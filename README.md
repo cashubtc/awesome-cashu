@@ -388,6 +388,7 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [agentecash](https://agentecashsdk.replit.app/) is a tool that uses private, instant ecash payments between autonomous AI agents.
 - [Agicash Giftcards](https://agi.cash/home) are Bitcoin giftcards powered by Cashu.
 - [Almandine](https://lab.oak-node.net/almandine) uses Athenut and is basic wrapper with a built-in CDK wallet.
+- [Archipelago](https://archipelago.builders) is a sovereign server OS with mesh networking whose built-in node wallet holds Cashu ecash, letting peers buy and sell files with Cashu tokens.
 - [Archon](https://github.com/archetech/archon) is a full-stack decentralized identity (DID) platform with integrated Cashu wallet and mint components.
 - [ARFL](https://github.com/0xciph3r/ARFL) is a decentralised VPN protocol and privacy-respecting bandwidth marketplace powered by Bitcoin and Cashu ecash. [Protocol Spec](https://github.com/0xciph3r/arfl-protocol)
 - [arti-cashu](https://git.cashu.dev/thesimplekid/arti-cashu) is an experimental demo of Cashu-paid bandwidth over a private three-hop Arti (Tor) circuit.
