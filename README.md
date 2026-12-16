@@ -139,9 +139,6 @@ Cashu is an open Ecash protocol for anyone to implement. The specifications, cal
 
 Cashu libraries allow developers to build wallets, mints, and other services that use Cashu.
 
-#### C
-- [nostrc](https://github.com/chebizarro/nostrc) is a C library for the Nostr protocol implementing NIP-60 Cashu Wallet support.
-
 #### C#
 - [dotnut](https://github.com/Kukks/DotNut) is a C# library implementing the Cashu protocol.
 
@@ -153,20 +150,15 @@ Cashu libraries allow developers to build wallets, mints, and other services tha
 - [cashucard/dart-sdk](https://github.com/cashucard/dart-sdk) is a Flutter and Dart library for accepting Cashu Card NFC payments.
 - [cdk-dart](https://github.com/cashubtc/cdk-dart) are Dart language bindings for the Cashu Development Kit (cdk).
 - [cdk_flutter](https://github.com/davidcaseria/cdk_flutter) provides Flutter/Dart bindings for the Cashu Development Kit (CDK).
-- [Dart NDK](https://github.com/relaystr/ndk) is a Dart/Flutter Nostr Development Kit with Cashu wallet use-cases and animated UR QR encoding for Cashu tokens.
 
 #### Go
 - [cdk-go](https://github.com/cashubtc/cdk-go) are Go language bindings for the Cashu Development Kit (cdk).
-- [go-nostr (`nip60`)](https://github.com/nbd-wtf/go-nostr) is a Go Nostr library featuring a dedicated `nip60` Cashu wallet package and client.
 
 #### Java
 
 - [Cashu-JDK](https://github.com/d4rp4t/Cashu-JDK) is a minimal, stateless reimplementation of the Cashu protocol in Java.
 - [cashu-lib](https://github.com/398ja/cashu-lib) is a Java library with core components for Cashu wallet and mint development.
 - [payment-adapter](https://github.com/398ja/payment-adapter) is a Cashu gateway framework and payment adapter implementation in Java.
-
-#### Kotlin
-- [Quartz](https://github.com/vitorpamplona/quartz) is a Kotlin Multiplatform Nostr library implementing native Cashu BDHKE cryptography, mint HTTP/WebSocket (NUT-17) operations, NUT-13 deterministic secrets, P2PK, V4 tokens, NIP-60 wallets, and NIP-61 Nutzaps.
 
 #### Python
 
@@ -186,7 +178,6 @@ Cashu libraries allow developers to build wallets, mints, and other services tha
 - [cdk-python](https://github.com/cashubtc/cdk-python) are Python language bindings for the Cashu Development Kit (cdk). 
 - [cdk-swift](https://github.com/cashubtc/cdk-swift) are Swift language bindings for the Cashu Development Kit (cdk).
 - [orange-sdk](https://github.com/lightningdevkit/orange-sdk) is a Lightning Development Kit (LDK) graduated-custody Bitcoin/Lightning SDK supporting Cashu (CDK) as a low-balance wallet backend.
-- [rust-nostr (`nostr`)](https://github.com/rust-nostr/nostr) is a Rust Nostr protocol library and SDK with built-in NIP-60 Cashu wallet support (`nip60` feature).
 - [satsettle](https://git.cashu.dev/thesimplekid/satsettle) is a Rust library for durable payment intents and settlement supporting Cashu, L402, and Lightning x402 offers.
 - [spillcash](https://github.com/stevenroose/spillcash) is a Rust implementation of Spilman unidirectional payment channels on Cashu.
 
@@ -195,17 +186,14 @@ Cashu libraries allow developers to build wallets, mints, and other services tha
 - [CashuSwift](https://github.com/zeugmaster/CashuSwift) is a Swift library implementing the Cashu protocol.
 - [CocoCashuSwift](https://github.com/imyrvold/CocoCashuSwift) is a modular Swift SDK for building Cashu wallets (companion to CocoCashuApp).
 - [CoreCashu](https://github.com/SparrowTek/CoreCashu) is a Swift library of core Cashu protocol primitives.
-- [NDKSwift](https://github.com/pablof7z/NDKSwift) is a Swift Nostr Development Kit for Apple platforms featuring `NDKSwiftCashu` for NIP-60 wallets and NIP-61 Nutzaps.
 
 #### Svelte
 - [Cyphertap](https://github.com/cypherflow/cyphertap) provides Nostr, Lightning & ecash in a single Svelte component.
 
 #### TypeScript & JavaScript
 
-- [Applesauce (`applesauce-wallet`)](https://github.com/hzrd149/applesauce) is a reactive TypeScript Nostr toolkit with `applesauce-wallet` for NIP-60 Cashu wallets and NIP-61 Nutzaps.
 - [@bao/cashu-wallet](https://github.com/baocommunity/cashu-wallet) provides Cashu wallet utilities supporting NIP-60 sync, backups, mint fetching, and NUT-18 payment requests.
 - [blind-sig-js](https://github.com/supertestnet/blind-sig-js) is a JavaScript library implementing Cashu's blind signature mechanism.
-- [blossom-client-sdk](https://github.com/hzrd149/blossom-client-sdk) is a TypeScript SDK for Blossom media servers with Cashu NUT-24 payment helpers.
 - [Cashu tools](https://github.com/gandlafbtc/cashu-tools) are advanced Cashu wallet tools based on cashu-ts in TypeScript.
 - [cashu-card-typescript](https://github.com/cashucard/cashu-card-typescript) is a TypeScript card reader and React Native NFC transport SDK for Cashu Card.
 - [cashu-crypto-ts](https://github.com/cashubtc/cashu-crypto-ts) is a TypeScript library that implements basic crypto operations for Cashu wallets and mints.
@@ -216,9 +204,22 @@ Cashu libraries allow developers to build wallets, mints, and other services tha
 - [coco-cashu-plugin-npc](https://github.com/Egge21M/coco-cashu-plugin-npc) is an NPubCash plugin for `@cashu/coco-core` bridging `npub.cash` Lightning Address claims.
 - [express-cashu](https://github.com/jbsdx/express-cashu) is Express middleware for NUT-24 HTTP 402 payments with Cashu.
 - [marketplace-cashu-ts](https://github.com/sudonym-btc/marketplace-cashu-ts) is a Nostr-agnostic Cashu escrow policy implementation for marketplaces.
-- [NDK (`@nostr-dev-kit/wallet`)](https://github.com/nostr-dev-kit/ndk) is the Nostr Development Kit monorepo providing `NDKCashuWallet` with full NIP-60 wallet and NIP-61 Nutzap support.
-- [nostr-core](https://github.com/nostr-core-org/nostr-core) is a vendor-neutral TypeScript Nostr and NWC library with native NIP-60, NIP-61, and NIP-87 Cashu modules.
 - [routstr-sdk](https://github.com/Routstr/routstr-sdk) is a framework-agnostic TypeScript SDK with built-in Cashu spending and balance management for Routstr AI APIs.
+
+## Nostr Libraries
+
+Nostr libraries and SDKs with built-in Cashu, NIP-60 wallet, or NIP-61 Nutzap support.
+
+- [Applesauce (`applesauce-wallet`)](https://github.com/hzrd149/applesauce) is a reactive TypeScript Nostr toolkit with `applesauce-wallet` for NIP-60 Cashu wallets and NIP-61 Nutzaps.
+- [blossom-client-sdk](https://github.com/hzrd149/blossom-client-sdk) is a TypeScript SDK for Blossom media servers with Cashu NUT-24 payment helpers.
+- [Dart NDK](https://github.com/relaystr/ndk) is a Dart/Flutter Nostr Development Kit with Cashu wallet use-cases and animated UR QR encoding for Cashu tokens.
+- [go-nostr (`nip60`)](https://github.com/nbd-wtf/go-nostr) is a Go Nostr library featuring a dedicated `nip60` Cashu wallet package and client.
+- [NDK (`@nostr-dev-kit/wallet`)](https://github.com/nostr-dev-kit/ndk) is the Nostr Development Kit monorepo (TypeScript) providing `NDKCashuWallet` with full NIP-60 wallet and NIP-61 Nutzap support.
+- [NDKSwift](https://github.com/pablof7z/NDKSwift) is a Swift Nostr Development Kit for Apple platforms featuring `NDKSwiftCashu` for NIP-60 wallets and NIP-61 Nutzaps.
+- [nostr-core](https://github.com/nostr-core-org/nostr-core) is a vendor-neutral TypeScript Nostr and NWC library with native NIP-60, NIP-61, and NIP-87 Cashu modules.
+- [nostrc](https://github.com/chebizarro/nostrc) is a C library for the Nostr protocol implementing NIP-60 Cashu Wallet support.
+- [Quartz](https://github.com/vitorpamplona/quartz) is a Kotlin Multiplatform Nostr library implementing native Cashu BDHKE cryptography, mint HTTP/WebSocket (NUT-17) operations, NUT-13 deterministic secrets, P2PK, V4 tokens, NIP-60 wallets, and NIP-61 Nutzaps.
+- [rust-nostr (`nostr`)](https://github.com/rust-nostr/nostr) is a Rust Nostr protocol library and SDK with built-in NIP-60 Cashu wallet support (`nip60` feature).
 
 ## Documentation Web Sites
 Note: These documentation sites are works in progress (WIP) and welcome feedback and suggestions for content.
