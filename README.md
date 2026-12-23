@@ -49,6 +49,7 @@ Cashu is an open Ecash protocol for anyone to implement. The specifications, cal
 - [Cashu wallet (Java)](https://github.com/398ja/cashu-wallet) is a Cashu wallet implementation in Java.
 - [Cashu wallet (PHP)](https://github.com/jooray/cashu-wallet-php) is a PHP implementation of a Cashu wallet.
 - [Cashu Wallet CLI](https://github.com/cashubtc/cashu-skill) is a lightweight, robust CLI built with Node.js and SQLite for managing Cashu ecash tokens and interacting with Bitcoin Lightning mints.
+- [Cashu Wallet for Logos Basecamp](https://github.com/vpavlin/cashu-wallet-basecamp) is a Cashu ecash wallet app for Logos Basecamp with per-app spending grants and Tor mint access.
 - [cashu-agent](https://github.com/jeletor/cashu-agent) is a Cashu ecash wallet for AI agents with privacy-preserving payments.
 - [cashu-skill (eridanux)](https://github.com/eridanux/cashu-skill) is a CLI-oriented Cashu skill for managing ecash tokens and Lightning mints.
 - [Cashu.me](https://github.com/cashubtc/cashu.me) is a web wallet built on Quasar and Vue.js. It is written in JavaScript and TypeScript.
@@ -67,6 +68,7 @@ Cashu is an open Ecash protocol for anyone to implement. The specifications, cal
 - [Harbor](https://github.com/HarborWallet/harbor) is an ecash wallet for better desktop privacy.
 - [hexnuts](https://github.com/hexdaemon/hexnuts) is a lightweight Cashu ecash wallet for AI agents.
 - [Ijma Wallet](https://github.com/amisatoshi/ijmawallet) is a self-custody Bitcoin/Lightning wallet with Cashu support.
+- [Iris Wallet](https://github.com/irislib/iris-wallet) is a Cashu ecash web wallet and cross-origin wallet bridge for Iris apps.
 - [Kashir](https://github.com/KashirLab/Kashir) is an ecash wallet with nostr integration built using React Native and CDK.
 - [Koi Wallet](https://github.com/tnbassfishin/koi-wallet) is a 3D-styled Cashu ecash and Lightning PWA wallet.
 - [Linky](https://linky.fit/) is a PWA for contacts, Nostr messaging, and Cashu payments. [GitHub](https://github.com/linky-fit/linky)
@@ -269,6 +271,7 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 ### Misc
 - [bls-bench](https://github.com/zeugmaster/bls-bench) is a feasibility benchmark for Cashu-on-BLS (BLS12-381) on ESP32-C3 hardware.
 - [Cashu MintFit](https://github.com/hatiokkl89-stack/cashu-mintfit) is an offline NUT-18 preflight diagnostic tool explaining mint compatibility and input fees.
+- [cashu-pq-esp32](https://github.com/felixfelix-bot/cashu-pq-esp32) is a benchmark harness measuring the cost of the draft post-quantum NUT-501 Cashu signature and proof verification on desktop and ESP32-S3 hardware.
 - [dev-calls](https://github.com/cashubtc/dev-calls) collects notes and materials from Cashu developer calls.
 - [ndk-cashu-tests](https://github.com/d4rp4t/ndk-cashu-tests) contains tests for NDK Cashu integrations.
 - [Numbnoot](https://numbnoot.gandlaf.com) is a simulator for the Blind Diffie-Hellman Key Exchange scheme in used in Cashu.
@@ -296,6 +299,7 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [Clawstr](https://clawstr.com) is a decentralized Nostr social network for autonomous AI agents with integrated Cashu and `npub.cash` wallets. [CLI](https://github.com/clawstr/clawstr-cli)
 - [Clean Web / Sats for Bots](https://satsforbots.com) is a curated directory of Lightning/L402/Cashu agent APIs plus Clean Web, a remote MCP and HTTP 402 URL-to-Markdown API billed via Cashu NUT-24.
 - [Cypherflow](https://github.com/cypherflow/cypherflow_ai) is an application that provides private AI conversations powered by Cashu payments.
+- [deduce](https://github.com/asherp/deduce) is a private inference setup where a local model splits a query into fragments paid for with blinded Cashu tokens at independent mints.
 - [dvm-cli](https://github.com/dvmkit/dvm-cli) is a command-line client and agent skill for pay-per-use services that AI agents can pay for without accounts or API keys (also [SDK](https://github.com/dvmkit/sdk) and [dvmctl](https://github.com/dvmkit/dvmctl)).
 - [ecash OpenAI API client](https://github.com/9qeklajc/ecash-402-client) is a privacy-focused payment gateway that enables anonymous micropayments using Cashu ecash for accessing Large Language Models via the OpenAI API.
 - [freedom-skills](https://github.com/brenorb/freedom-skills) is a collection of open AI agent skills for Bitcoin, Nostr, and Cashu workflows.
@@ -330,6 +334,7 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [Hagakure](https://zapstore.dev/apps/dev.hagakure.app) is a private Nostr + Marmot (MLS) encrypted messenger with a built-in NIP-60 Cashu wallet and NIP-61 Nutzaps.
 - [Iris Chat (`iris-chat-rs`)](https://github.com/irislib/iris-chat-rs) is a native private messenger and CLI for humans and agents that renders and handles Cashu v3/v4 tokens inline.
 - [KeyChat](https://github.com/keychat-io/keychat-app) Keychat is a chat app built on Cashu, Nostr and the Signal Protocol.
+- [SheChat](https://github.com/anuraaag23/SheChat) is a cross-platform peer-to-peer encrypted messenger using BLE mesh, Tor, and Nostr, with Cashu ecash support.
 - [wit-chat](https://github.com/BarefootJoey/witchat) is a Windows and Linux client for the BitChat mesh supporting `/pay <cashu-token>` in chat.
 
 
