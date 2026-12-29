@@ -66,7 +66,6 @@ Cashu is an open Ecash protocol for anyone to implement. The specifications, cal
 - [eNuts 2](https://github.com/cashubtc/eNuts/tree/master) is a Cashu wallet being resurrected from the original eNuts wallet.
 - [Find My Nuts](https://github.com/zeugmaster/find-my-nuts) is a proof-of-concept ESP32 Cashu hardware wallet that broadcasts ecash tokens over Apple's Find My network.
 - [Harbor](https://github.com/HarborWallet/harbor) is an ecash wallet for better desktop privacy.
-- [Hashu.me](https://github.com/asherp/hashu.me) is a mining Cashu wallet connecting mines, pools, and mints using Chaumian hash vouchers. [Site](https://app.hashu.io)
 - [hexnuts](https://github.com/hexdaemon/hexnuts) is a lightweight Cashu ecash wallet for AI agents.
 - [Ijma Wallet](https://github.com/amisatoshi/ijmawallet) is a self-custody Bitcoin/Lightning wallet with Cashu support.
 - [Iris Wallet](https://github.com/irislib/iris-wallet) is a Cashu ecash web wallet and cross-origin wallet bridge for Iris apps.
@@ -487,6 +486,7 @@ Note: These documentation sites are works in progress (WIP) and welcome feedback
 - [Hashpool](https://github.com/vnprc/hashpool) is an accountless mining pool that uses ecash to represent mining shares.
 - [Hashtree](https://github.com/mmalmi/hashtree) is permissionless storage and Git for humans and agents with an integrated Cashu CLI and paid blob routing.
 - [hashu](https://github.com/asherp/hashu) is a hashrate proxy that mints hashrate vouchers via Cashu.
+- [Hashu.me](https://github.com/asherp/hashu.me) is a mining Cashu wallet connecting mines, pools, and mints using Chaumian hash vouchers. [Site](https://app.hashu.io)
 - [Hide a message in an emoji](https://github.com/paulgb/emoji-encoder) is a [Site](https://emoji.paulbutler.org) that allows you to hide ecash in an emoji.
 - [HyperWave](https://github.com/mnaamani/hyper-wave) is a peer-to-peer messaging and networking app with a built-in Cashu wallet.
 - [Kakaonut](https://github.com/swedishfrenchpress/kakaonut) is a steganographic tool that embeds Cashu ecash inside ordinary photos.
