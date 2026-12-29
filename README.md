@@ -66,6 +66,7 @@ Cashu is an open Ecash protocol for anyone to implement. The specifications, cal
 - [eNuts 2](https://github.com/cashubtc/eNuts/tree/master) is a Cashu wallet being resurrected from the original eNuts wallet.
 - [Find My Nuts](https://github.com/zeugmaster/find-my-nuts) is a proof-of-concept ESP32 Cashu hardware wallet that broadcasts ecash tokens over Apple's Find My network.
 - [Harbor](https://github.com/HarborWallet/harbor) is an ecash wallet for better desktop privacy.
+- [Hashu.me](https://github.com/asherp/hashu.me) is a mining Cashu wallet connecting mines, pools, and mints using Chaumian hash vouchers. [Site](https://app.hashu.io)
 - [hexnuts](https://github.com/hexdaemon/hexnuts) is a lightweight Cashu ecash wallet for AI agents.
 - [Ijma Wallet](https://github.com/amisatoshi/ijmawallet) is a self-custody Bitcoin/Lightning wallet with Cashu support.
 - [Iris Wallet](https://github.com/irislib/iris-wallet) is a Cashu ecash web wallet and cross-origin wallet bridge for Iris apps.
